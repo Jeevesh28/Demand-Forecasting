@@ -3,11 +3,12 @@
 Monthly sales forecasting for electric fans across four warehouses. After trying ARIMA, SARIMA, Prophet, Holt's linear trend and tree ensembles, the best submission was a one-line rule built from two observations about the data and the scoring metric.
 
 > **Inter Hall Data Analytics 2021-22**, IIT Kharagpur · **1st runner-up**
-> <!-- Team: add teammate names here -->
 
 **Stack:** Python · pandas · statsmodels · Prophet · scikit-learn · XGBoost
 
 ---
+
+[Open the analysis notebook](Inter%20Hall%20Data%20Analytics%202021-22.ipynb)
 
 ## Problem
 
